@@ -31,5 +31,37 @@ export const menuData = [
     nivelPicante: "muy alto",
     precio: 14000,
     
+  },
+  {
+    id: 5,
+    nombrePlato: "Quesabirrias",
+    descripcion: "Tortillas de maíz con carne de res desmechada y mucho queso fundido.",
+    nivelPicante: "bajo",
+    precio: 19500,
+    
+  },
+  {
+    id: 6,
+    nombrePlato: "Pozole Rojo",
+    descripcion: "Sopa tradicional a base de granos de maíz con carne de cerdo.",
+    nivelPicante: "medio alto",
+    precio: 21000,
+    
+  },
+  {
+    id: 7,
+    nombrePlato: "Flautas de Pollo",
+    descripcion: "Cuatro tacos dorados y crujientes con lechuga, crema y queso.",
+    nivelPicante: "bajo",
+    precio: 16000,
+    
+  },
+  {
+    id: 8,
+    nombrePlato: "Gringas de Pastor",
+    descripcion: "Tortilla de harina con carne al pastor, queso y piña asada.",
+    nivelPicante: "bajo",
+    precio: 17500,
+    
   }
 ];
